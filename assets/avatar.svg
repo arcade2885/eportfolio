@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="Avatar de Baptiste Grolaux">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e9d7b4"/>
+      <stop offset="1" stop-color="#cdb184"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#a12a2a"/>
+      <stop offset="1" stop-color="#6c1717"/>
+    </linearGradient>
+  </defs>
+  <rect width="240" height="240" fill="url(#bg)"/>
+  <g opacity="0.22" fill="none" stroke="#47331f" stroke-width="1">
+    <path d="M0 40h240M0 80h240M0 120h240M0 160h240M0 200h240"/>
+    <path d="M40 0v240M80 0v240M120 0v240M160 0v240M200 0v240"/>
+  </g>
+  <circle cx="120" cy="128" r="104" fill="none" stroke="#a9791f" stroke-width="2" stroke-dasharray="3 6"/>
+  <circle cx="120" cy="102" r="44" fill="url(#accent)"/>
+  <path d="M54 224c6-42 33-66 66-66s60 24 66 66" fill="url(#accent)"/>
+  <text x="120" y="116" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="44" font-weight="700" fill="#f9efd9">BG</text>
+</svg>

@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Baptiste Grolaux — ePortfolio · Technologie de l'informatique</title>
+  <meta name="description" content="ePortfolio de Baptiste Grolaux, étudiant en technologie de l'informatique à l'EPHEC. Parcours, traits de caractère et premières expériences." />
+  <meta name="theme-color" content="#f1e4c8" />
+  <meta name="color-scheme" content="light" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;900&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu principal</a>
+
+  <!-- Barre de progression / XP -->
+  <div class="xp-bar" aria-hidden="true">
+    <div class="xp-bar__fill" id="xpFill"></div>
+  </div>
+
+  <!-- En-tête -->
+  <header class="site-header" id="siteHeader">
+    <a href="#accueil" class="brand" aria-label="Baptiste Grolaux — Accueil">
+      <span class="brand__mono">BG</span>
+      <span class="brand__name">Baptiste<span>.</span>Grolaux</span>
+    </a>
+
+    <button type="button" class="comfort-toggle" id="comfortToggle" aria-pressed="false" aria-label="Activer le confort de lecture : texte plus grand et contraste renforcé" title="Confort de lecture : texte plus grand et contraste renforcé">
+      <span class="comfort-toggle__aa" aria-hidden="true">Aa</span>
+      <span class="comfort-toggle__label" aria-hidden="true">Confort</span>
+    </button>
+
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="Ouvrir le menu">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="main-nav" id="mainNav" aria-label="Navigation principale">
+      <a href="#accueil" class="nav-link is-active" aria-current="true">Accueil</a>
+      <a href="#a-propos" class="nav-link">À propos de moi</a>
+      <a href="#caracterise" class="nav-link">Ce qui me caractérise</a>
+      <a href="#experiences" class="nav-link">Expériences &amp; compétences</a>
+    </nav>
+  </header>
+
+  <main id="contenu">
+    <!-- ================= ACCUEIL ================= -->
+    <section class="hero" id="accueil">
+      <div class="hero__glow" aria-hidden="true"></div>
+
+      <div class="container hero__grid">
+        <div class="hero__intro reveal">
+          <p class="eyebrow"><span class="dot"></span> ePortfolio · Technologie de l'informatique · EPHEC</p>
+
+          <div class="terminal" aria-hidden="true">
+            <div class="terminal__bar">
+              <span></span><span></span><span></span>
+              <em>profil — bash</em>
+            </div>
+            <div class="terminal__body">
+              <p><span class="t-prompt">baptiste@ephec:~$</span> <span id="typedLine"></span><span class="t-caret" id="typedCaret">▋</span></p>
+            </div>
+          </div>
+
+          <h1 class="hero__title">Baptiste <span>Grolaux</span></h1>
+          <p class="hero__tagline">Curieux, fiable et toujours en train d'apprendre — <strong>le code comme terrain de jeu.</strong></p>
+          <p class="hero__lead">
+            Bonjour, je suis Baptiste Grolaux, étudiant en technologie de l'informatique à l'EPHEC.
+            J'aime comprendre comment les choses fonctionnent, résoudre des problèmes et travailler
+            en équipe pour faire avancer un projet.
+          </p>
+
+          <div class="hero__actions">
+            <a href="#a-propos" class="btn btn--primary">Découvrir mon profil <span aria-hidden="true">→</span></a>
+            <button type="button" class="btn btn--ghost" id="rollBtnHero">
+              <span class="die-mini" aria-hidden="true">d20</span> Lancer le d20
+            </button>
+          </div>
+
+          <ul class="hero__meta" aria-label="En bref">
+            <li><span>Âge</span><strong>21 ans · Étudiant IT</strong></li>
+            <li><span>Formation</span><strong>EPHEC</strong></li>
+            <li><span>Naissance</span><strong>2005</strong></li>
+            <li><span>Alignement</span><strong>Fiable &amp; à l'écoute</strong></li>
+          </ul>
+        </div>
+
+        <!-- Fiche de personnage -->
+        <aside class="hero__card reveal" aria-label="Fiche de personnage">
+          <div class="char-card">
+            <div class="char-card__top">
+              <span class="chip chip--gold">★ Niveaux 21</span>
+              <span class="chip">Fiche de personnage</span>
+            </div>
+
+            <div class="portrait">
+              <div class="portrait__ring" aria-hidden="true"></div>
+              <img id="portraitImg" src="assets/avatar.svg" alt="Portrait de Baptiste Grolaux" width="220" height="220" />
+            </div>
+
+            <h2 class="char-card__name">Baptiste Grolaux</h2>
+            <p class="char-card__class">Étudiant en technologie de l'informatique</p>
+
+            <ul class="char-stats">
+              <li><span>Écoute</span><div class="pips" data-pips="4"></div></li>
+              <li><span>Coopération</span><div class="pips" data-pips="4"></div></li>
+              <li><span>Adaptabilité</span><div class="pips" data-pips="3"></div></li>
+            </ul>
+
+            <div class="char-card__foot">
+              <span>🎮 Jeux vidéo</span><span>📖 Manga</span><span>🎲 DnD</span>
+            </div>
+          </div>
+
+          <!-- SVG d20 décoratif -->
+          <svg class="d20-float" viewBox="0 0 100 100" aria-hidden="true">
+            <polygon points="50,4 93,28 93,72 50,96 7,72 7,28" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+            <polygon points="50,4 70,40 93,28" fill="none" stroke="currentColor" stroke-width="1.6"/>
+            <polygon points="50,4 30,40 7,28" fill="none" stroke="currentColor" stroke-width="1.6"/>
+            <polygon points="30,40 70,40 50,66" fill="none" stroke="currentColor" stroke-width="1.6"/>
+            <polygon points="7,72 30,40 50,66" fill="none" stroke="currentColor" stroke-width="1.6"/>
+            <polygon points="93,72 70,40 50,66" fill="none" stroke="currentColor" stroke-width="1.6"/>
+            <polygon points="50,66 50,96 7,72" fill="none" stroke="currentColor" stroke-width="1.6"/>
+            <polygon points="50,66 50,96 93,72" fill="none" stroke="currentColor" stroke-width="1.6"/>
+            <text x="50" y="58" text-anchor="middle" font-size="15" font-weight="700" fill="currentColor" font-family="monospace">20</text>
+          </svg>
+        </aside>
+      </div>
+
+      <!-- Bandeau d20 -->
+      <div class="container dice-band reveal" id="diceBand">
+        <div class="dice-band__text">
+          <p class="eyebrow"><span class="dot dot--gold"></span> Table de jeu</p>
+          <h2>Lance le <span class="dice-word">d20</span> de la caractéristique</h2>
+          <p>Un jet au hasard pour découvrir un de mes traits — comme autour d'une table de Donjons &amp; Dragons.</p>
+        </div>
+        <div class="dice-band__game">
+          <button type="button" class="d20-btn" id="rollBtn" aria-label="Lancer le dé à 20 faces">
+            <span class="d20-btn__die" id="dieVisual">?</span>
+          </button>
+          <div class="dice-result" id="diceResult" role="status" aria-live="polite">
+            <span class="dice-result__label">Résultat</span>
+            <p class="dice-result__text" id="diceText">Clique sur le dé pour tenter ta chance.</p>
+            <p class="dice-result__hint">Jet de d20 · 1 = échec critique, 20 = coup critique</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= À PROPOS DE MOI ================= -->
+    <section class="section" id="a-propos">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="eyebrow"><span class="section__num">01</span> Qui suis-je aujourd'hui ?</p>
+          <h2 class="section__title">À propos de <span>moi</span></h2>
+        </header>
+
+        <div class="about-grid">
+          <!-- Parcours -->
+          <article class="card card--parcours reveal">
+            <h3 class="card__title"><span class="card__icon" aria-hidden="true">✦</span> Mon parcours</h3>
+            <ol class="timeline">
+              <li>
+                <span class="timeline__step">1<sup>re</sup> → 4<sup>e</sup></span>
+                <div>
+                  <strong>NDA</strong>
+                  <p>2017 – 2020 · j'ai doublé ma 4<sup>e</sup>.</p>
+                </div>
+              </li>
+              <li>
+                <span class="timeline__step">5<sup>e</sup> → 6<sup>e</sup></span>
+                <div>
+                  <strong>CTSJW</strong>
+                  <p>2021 – 2022.</p>
+                </div>
+              </li>
+              <li class="is-current">
+                <span class="timeline__step">Supérieur</span>
+                <div>
+                  <strong>EPHEC</strong>
+                  <p>2023 – aujourd'hui · Technologie de l'informatique.</p>
+                </div>
+              </li>
+            </ol>
+          </article>
+
+          <!-- Intérêts -->
+          <article class="card reveal">
+            <h3 class="card__title"><span class="card__icon" aria-hidden="true">❖</span> Mes intérêts</h3>
+            <ul class="interest-list">
+              <li>
+                <span class="interest-list__emoji" aria-hidden="true">🎮</span>
+                <div><strong>Jeux vidéo</strong><p>J'aime les jeux de logique, les puzzles et les jeux de gestion.</p></div>
+              </li>
+              <li>
+                <span class="interest-list__emoji" aria-hidden="true">📖</span>
+                <div><strong>Manga</strong><p>Tous les genres — une passion héritée de mon père.</p></div>
+              </li>
+              <li>
+                <span class="interest-list__emoji" aria-hidden="true">🎲</span>
+                <div><strong>Donjons &amp; Dragons</strong><p>J'aime la stratégie et me retrouver entre amis.</p></div>
+              </li>
+            </ul>
+          </article>
+
+          <!-- Pourquoi l'informatique -->
+          <article class="card card--accent reveal">
+            <h3 class="card__title"><span class="card__icon" aria-hidden="true">✎</span> Pourquoi technologie de l'informatique ?</h3>
+            <p>
+              Depuis tout petit, j'ai regardé mon père coder et j'ai toujours trouvé cela intéressant.
+              C'est ce qui m'a donné envie de comprendre comment les choses fonctionnent et de me lancer
+              dans des études de <strong>technologie de l'informatique</strong>.
+            </p>
+          </article>
+
+          <!-- Ce qui m'anime -->
+          <article class="card reveal">
+            <h3 class="card__title"><span class="card__icon" aria-hidden="true">✹</span> Ce qui m'anime</h3>
+            <p>
+              <strong>Comprendre, progresser et être utile au groupe.</strong> J'aime apprendre de nouvelles choses
+              et voir un projet aboutir grâce à un travail bien fait en équipe.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CE QUI ME CARACTÉRISE ================= -->
+    <section class="section section--alt" id="caracterise">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="eyebrow"><span class="section__num">02</span> Mieux me connaître</p>
+          <h2 class="section__title">Ce qui me <span>caractérise</span></h2>
+        </header>
+
+        <!-- Forces + motivations -->
+        <div class="traits-grid">
+          <div class="reveal">
+            <h3 class="group-title">Mes forces</h3>
+            <div class="force-list">
+              <article class="force-card">
+                <span class="force-card__badge">Écoute</span>
+                <h4>Écoute et empathie</h4>
+                <p>Je remarque l'ambiance et je laisse les gens s'exprimer.</p>
+              </article>
+              <article class="force-card">
+                <span class="force-card__badge">Coopération</span>
+                <h4>Coopération</h4>
+                <p>Je suis fiable dans un groupe et je respecte les consignes.</p>
+              </article>
+              <article class="force-card">
+                <span class="force-card__badge">Adaptabilité</span>
+                <h4>Adaptabilité</h4>
+                <p>Je m'adapte facilement au contexte : famille, amis, travail.</p>
+              </article>
+            </div>
+          </div>
+
+          <div class="reveal">
+            <h3 class="group-title">Mes motivations</h3>
+            <ul class="motivation-list">
+              <li><span aria-hidden="true">✦</span> Apprendre et monter en compétences.</li>
+              <li><span aria-hidden="true">✦</span> Réussir un projet en équipe.</li>
+              <li><span aria-hidden="true">✦</span> Être reconnu pour un travail sérieux et bien fait.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- DISC -->
+        <div class="disc-grid">
+          <article class="card disc-card reveal">
+            <h3 class="card__title"><span class="card__icon" aria-hidden="true">▤</span> Ma façon de fonctionner — profil DISC</h3>
+            <p class="disc-lead">
+              Mon profil dominant est <strong>Enfant soumis (34)</strong>, suivi de
+              <strong>Parent nourricier (28)</strong> et <strong>Adulte (26)</strong>.
+            </p>
+            <p class="disc-note">
+              Enfant soumis ne veut pas dire passif : je me retrouve très souvent à <strong>prendre en charge le groupe</strong>,
+              car je déteste la désorganisation. Quand personne ne structure le travail, mon stress devient plus fort
+              que ma peur de prendre un groupe en charge.
+            </p>
+
+            <div class="disc-chart" id="discChart" role="img" aria-label="Graphique du profil DISC : Enfant soumis 34, Parent nourricier 28, Adulte 26, Parent normatif 20, Enfant rebelle 14, Enfant libre 12.">
+              <div class="disc-row" data-value="34">
+                <span class="disc-row__label">Enfant soumis</span>
+                <div class="disc-row__track"><div class="disc-row__bar"><i>34</i></div></div>
+              </div>
+              <div class="disc-row" data-value="28">
+                <span class="disc-row__label">Parent nourricier</span>
+                <div class="disc-row__track"><div class="disc-row__bar"><i>28</i></div></div>
+              </div>
+              <div class="disc-row" data-value="26">
+                <span class="disc-row__label">Adulte</span>
+                <div class="disc-row__track"><div class="disc-row__bar"><i>26</i></div></div>
+              </div>
+              <div class="disc-row" data-value="20">
+                <span class="disc-row__label">Parent normatif</span>
+                <div class="disc-row__track"><div class="disc-row__bar"><i>20</i></div></div>
+              </div>
+              <div class="disc-row" data-value="14">
+                <span class="disc-row__label">Enfant rebelle</span>
+                <div class="disc-row__track"><div class="disc-row__bar"><i>14</i></div></div>
+              </div>
+              <div class="disc-row" data-value="12">
+                <span class="disc-row__label">Enfant libre</span>
+                <div class="disc-row__track"><div class="disc-row__bar"><i>12</i></div></div>
+              </div>
+            </div>
+            <p class="disc-scale"><span>0</span><span>10</span><span>20</span><span>30</span><span>40</span></p>
+          </article>
+
+          <article class="card disc-context reveal">
+            <h3 class="card__title"><span class="card__icon" aria-hidden="true">↻</span> Selon le contexte</h3>
+            <div class="tabs" role="tablist" aria-label="Comportement selon le contexte">
+              <button type="button" class="tab is-active" role="tab" aria-selected="true" aria-controls="panel-famille" id="tab-famille" data-tab="famille">En famille</button>
+              <button type="button" class="tab" role="tab" aria-selected="false" aria-controls="panel-amis" id="tab-amis" data-tab="amis" tabindex="-1">Entre amis</button>
+              <button type="button" class="tab" role="tab" aria-selected="false" aria-controls="panel-travail" id="tab-travail" data-tab="travail" tabindex="-1">Au travail</button>
+            </div>
+
+            <div class="tab-panels">
+              <div class="tab-panel is-active" role="tabpanel" id="panel-famille" aria-labelledby="tab-famille">
+                <span class="role-chip">Soumis</span>
+                <p>Coopératif et respectueux des règles, je valorise l'harmonie et la coopération au sein du groupe.</p>
+              </div>
+              <div class="tab-panel" role="tabpanel" id="panel-amis" aria-labelledby="tab-amis" hidden>
+                <span class="role-chip">Parent nourricier + Enfant soumis</span>
+                <p>Attentionné et à l'écoute, je suis prêt à aider, à faire des compromis pour le bien-être des autres.</p>
+              </div>
+              <div class="tab-panel" role="tabpanel" id="panel-travail" aria-labelledby="tab-travail" hidden>
+                <span class="role-chip">Adulte / formatif + Soumis</span>
+                <p>Sérieux et ouvert aux remarques, je respecte les consignes et je m'adapte aux objectifs communs.
+                Je prends aussi le groupe en charge quand personne ne structure le travail.</p>
+              </div>
+            </div>
+
+            <blockquote class="quote">
+              <span class="quote__mark" aria-hidden="true">“</span>
+              Je regarde la personne, je la laisse parler et je fais attention à son intonation et aux faits qu'elle donne.
+            </blockquote>
+          </article>
+        </div>
+
+        <!-- Axes de développement -->
+        <div class="reveal">
+          <h3 class="group-title group-title--center">Mes axes de développement</h3>
+          <div class="axes-grid">
+            <article class="axis-card">
+              <span class="axis-card__lvl">Axe 01</span>
+              <h4>Dire vrai plutôt qu'éviter le conflit</h4>
+              <p>J'ai tendance à éviter les conflits au point de mentir impulsivement, ce qui en crée de plus gros plus tard. Je veux apprendre à exprimer un désaccord tôt, calmement et honnêtement.</p>
+            </article>
+            <article class="axis-card">
+              <span class="axis-card__lvl">Axe 02</span>
+              <h4>Décider sans attendre la validation</h4>
+              <p>Je recherche constamment la reconnaissance d'une personne responsable, ce qui me fait douter de chacune de mes actions et me paralyse. Je veux apprendre à faire confiance à mes décisions.</p>
+            </article>
+            <article class="axis-card">
+              <span class="axis-card__lvl">Axe 03</span>
+              <h4>Être moi-même avec mes camarades</h4>
+              <p>J'ai peur de la façon dont mes camarades me perçoivent, au point de jouer un personnage pour me cacher. Je veux oser agir et parler comme je suis vraiment.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= EXPÉRIENCES & COMPÉTENCES ================= -->
+    <section class="section" id="experiences">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="eyebrow"><span class="section__num">03</span> Ce que je peux prouver</p>
+          <h2 class="section__title">Expériences &amp; <span>compétences</span></h2>
+          <p class="section__sub">Une expérience, ce qu'elle m'a appris, ce qu'elle dit de moi — et la compétence que j'y associe.</p>
+        </header>
+
+        <div class="quest-list">
+          <!-- Expérience 1 -->
+          <article class="quest-card quest-card--open" data-quest>
+            <button type="button" class="quest-card__head" aria-expanded="true" aria-controls="quest1">
+              <span class="quest-card__num">01</span>
+              <span class="quest-card__heading">
+                <span class="quest-card__tag">Expérience scolaire</span>
+                <span class="quest-card__title">Projet de dev2 en équipe à l'EPHEC</span>
+                <span class="quest-card__teaser">Développement d'une partie du projet et prise en charge du groupe comme chef d'équipe.</span>
+              </span>
+              <span class="quest-card__toggle" aria-hidden="true"></span>
+            </button>
+            <div class="quest-card__body" id="quest1">
+              <div class="quest-card__inner">
+                <dl class="quest-detail">
+                  <div><dt>L'expérience</dt><dd>Projet de dev2 réalisé en cours à l'EPHEC, en équipe.</dd></div>
+                  <div><dt>Ce que j'ai fait</dt><dd>J'ai pris en charge une partie du développement et la coordination avec le groupe. Je suis devenu chef de groupe quand personne ne voulait le prendre en charge.</dd></div>
+                  <div><dt>Ce que j'ai appris</dt><dd>Organiser mon travail, relire le code des autres, communiquer mes difficultés à temps, gérer mon temps de travail et gérer l'équipe.</dd></div>
+                  <div><dt>Ce que cela dit de moi</dt><dd>Je suis fiable et je persévère jusqu'à ce que ça fonctionne.</dd></div>
+                </dl>
+                <div class="quest-card__skills">
+                  <span class="skill-tag">Travail en équipe</span>
+                  <span class="skill-tag">Gestion d'équipe</span>
+                  <span class="skill-tag">Résolution de problèmes</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Expérience 2 -->
+          <article class="quest-card" data-quest>
+            <button type="button" class="quest-card__head" aria-expanded="false" aria-controls="quest2">
+              <span class="quest-card__num">02</span>
+              <span class="quest-card__heading">
+                <span class="quest-card__tag">Expérience personnelle</span>
+                <span class="quest-card__title">Parties de Donjons &amp; Dragons</span>
+                <span class="quest-card__teaser">Coopérer, écouter les idées des autres, s'adapter aux imprévus et gérer des ressources limitées.</span>
+              </span>
+              <span class="quest-card__toggle" aria-hidden="true"></span>
+            </button>
+            <div class="quest-card__body" id="quest2" hidden>
+              <div class="quest-card__inner">
+                <dl class="quest-detail">
+                  <div><dt>L'expérience</dt><dd>Participation régulière à des parties de Donjons &amp; Dragons.</dd></div>
+                  <div><dt>Ce que j'ai fait</dt><dd>Coopérer avec les autres joueurs, écouter leurs idées, m'adapter aux imprévus et gérer des ressources limitées.</dd></div>
+                  <div><dt>Ce que j'ai appris</dt><dd>Écouter avant de parler, défendre une idée calmement, faire des compromis.</dd></div>
+                  <div><dt>Ce que cela dit de moi</dt><dd>Je suis à l'écoute et je m'adapte au groupe.</dd></div>
+                </dl>
+                <div class="quest-card__skills">
+                  <span class="skill-tag">Écoute active</span>
+                  <span class="skill-tag">Coopération</span>
+                  <span class="skill-tag">Gestion des ressources</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Expérience 3 -->
+          <article class="quest-card" data-quest>
+            <button type="button" class="quest-card__head" aria-expanded="false" aria-controls="quest3">
+              <span class="quest-card__num">03</span>
+              <span class="quest-card__heading">
+                <span class="quest-card__tag">Expérience personnelle</span>
+                <span class="quest-card__title">Tour de la Belgique avec des amis venant de l'étranger</span>
+                <span class="quest-card__teaser">Organisation des paiements et d'une partie des voyages.</span>
+              </span>
+              <span class="quest-card__toggle" aria-hidden="true"></span>
+            </button>
+            <div class="quest-card__body" id="quest3" hidden>
+              <div class="quest-card__inner">
+                <dl class="quest-detail">
+                  <div><dt>L'expérience</dt><dd>Un tour de la Belgique avec des amis venant de l'étranger.</dd></div>
+                  <div><dt>Ce que j'ai fait</dt><dd>J'ai organisé les paiements et une partie des voyages.</dd></div>
+                  <div><dt>Ce que j'ai appris</dt><dd>Je stresse fort quand il n'y a pas de plan concret, et je me sens obligé de prendre le contrôle si personne ne le prend.</dd></div>
+                  <div><dt>Ce que cela dit de moi</dt><dd>Je prends mes responsabilités et je suis fiable quand le groupe a besoin d'un cadre.</dd></div>
+                </dl>
+                <div class="quest-card__skills">
+                  <span class="skill-tag">Organisation</span>
+                  <span class="skill-tag">Gestion du stress</span>
+                  <span class="skill-tag">Prise d'initiative</span>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <div>
+        <p class="brand__name brand__name--footer">Baptiste<span>.</span>Grolaux</p>
+        <p class="site-footer__sub">ePortfolio — Technologie de l'informatique · EPHEC</p>
+      </div>
+      <p class="site-footer__made">Écrit à la plume avec HTML, CSS &amp; JavaScript <span aria-hidden="true">·</span> <a href="#accueil">Retour en haut ↑</a></p>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
