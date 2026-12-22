@@ -7,6 +7,7 @@
   <meta name="description" content="ePortfolio de Baptiste Grolaux, étudiant en technologie de l'informatique à l'EPHEC. Parcours, traits de caractère et premières expériences." />
   <meta name="theme-color" content="#f1e4c8" />
   <meta name="color-scheme" content="light" />
+  <meta name="robots" content="noindex, nofollow" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;900&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet" />
@@ -41,6 +42,7 @@
       <a href="#accueil" class="nav-link is-active" aria-current="true">Accueil</a>
       <a href="#a-propos" class="nav-link">À propos de moi</a>
       <a href="#caracterise" class="nav-link">Ce qui me caractérise</a>
+      <a href="#communication" class="nav-link">Communication</a>
       <a href="#experiences" class="nav-link">Expériences &amp; compétences</a>
     </nav>
   </header>
@@ -88,9 +90,9 @@
         </div>
 
         <!-- Fiche de personnage -->
-        <aside class="hero__card reveal" aria-label="Fiche de personnage">
-          <div class="char-card">
-            <div class="char-card__top">
+        <aside class="hero__sheet reveal" aria-label="Fiche de personnage">
+          <div class="char-sheet">
+            <div class="char-sheet__top">
               <span class="chip chip--gold">★ Niveaux 21</span>
               <span class="chip">Fiche de personnage</span>
             </div>
@@ -100,8 +102,8 @@
               <img id="portraitImg" src="assets/avatar.svg" alt="Portrait de Baptiste Grolaux" width="220" height="220" />
             </div>
 
-            <h2 class="char-card__name">Baptiste Grolaux</h2>
-            <p class="char-card__class">Étudiant en technologie de l'informatique</p>
+            <h2 class="char-sheet__name">Baptiste Grolaux</h2>
+            <p class="char-sheet__class">Étudiant en technologie de l'informatique</p>
 
             <ul class="char-stats">
               <li><span>Écoute</span><div class="pips" data-pips="4"></div></li>
@@ -109,7 +111,7 @@
               <li><span>Adaptabilité</span><div class="pips" data-pips="3"></div></li>
             </ul>
 
-            <div class="char-card__foot">
+            <div class="char-sheet__foot">
               <span>🎮 Jeux vidéo</span><span>📖 Manga</span><span>🎲 DnD</span>
             </div>
           </div>
@@ -159,8 +161,8 @@
 
         <div class="about-grid">
           <!-- Parcours -->
-          <article class="card card--parcours reveal">
-            <h3 class="card__title"><span class="card__icon" aria-hidden="true">✦</span> Mon parcours</h3>
+          <article class="about-block about-block--parcours reveal">
+            <h3 class="entry-title"><span class="entry-icon" aria-hidden="true">✦</span> Mon parcours</h3>
             <ol class="timeline">
               <li>
                 <span class="timeline__step">1<sup>re</sup> → 4<sup>e</sup></span>
@@ -187,8 +189,8 @@
           </article>
 
           <!-- Intérêts -->
-          <article class="card reveal">
-            <h3 class="card__title"><span class="card__icon" aria-hidden="true">❖</span> Mes intérêts</h3>
+          <article class="about-block reveal">
+            <h3 class="entry-title"><span class="entry-icon" aria-hidden="true">❖</span> Mes intérêts</h3>
             <ul class="interest-list">
               <li>
                 <span class="interest-list__emoji" aria-hidden="true">🎮</span>
@@ -206,8 +208,8 @@
           </article>
 
           <!-- Pourquoi l'informatique -->
-          <article class="card card--accent reveal">
-            <h3 class="card__title"><span class="card__icon" aria-hidden="true">✎</span> Pourquoi technologie de l'informatique ?</h3>
+          <article class="about-block about-block--accent reveal">
+            <h3 class="entry-title"><span class="entry-icon" aria-hidden="true">✎</span> Pourquoi technologie de l'informatique&nbsp;?</h3>
             <p>
               Depuis tout petit, j'ai regardé mon père coder et j'ai toujours trouvé cela intéressant.
               C'est ce qui m'a donné envie de comprendre comment les choses fonctionnent et de me lancer
@@ -216,8 +218,8 @@
           </article>
 
           <!-- Ce qui m'anime -->
-          <article class="card reveal">
-            <h3 class="card__title"><span class="card__icon" aria-hidden="true">✹</span> Ce qui m'anime</h3>
+          <article class="about-block reveal">
+            <h3 class="entry-title"><span class="entry-icon" aria-hidden="true">✹</span> Ce qui m'anime</h3>
             <p>
               <strong>Comprendre, progresser et être utile au groupe.</strong> J'aime apprendre de nouvelles choses
               et voir un projet aboutir grâce à un travail bien fait en équipe.
@@ -240,18 +242,18 @@
           <div class="reveal">
             <h3 class="group-title">Mes forces</h3>
             <div class="force-list">
-              <article class="force-card">
-                <span class="force-card__badge">Écoute</span>
+              <article class="force-item">
+                <span class="force-item__badge">Écoute</span>
                 <h4>Écoute et empathie</h4>
                 <p>Je remarque l'ambiance et je laisse les gens s'exprimer.</p>
               </article>
-              <article class="force-card">
-                <span class="force-card__badge">Coopération</span>
+              <article class="force-item">
+                <span class="force-item__badge">Coopération</span>
                 <h4>Coopération</h4>
                 <p>Je suis fiable dans un groupe et je respecte les consignes.</p>
               </article>
-              <article class="force-card">
-                <span class="force-card__badge">Adaptabilité</span>
+              <article class="force-item">
+                <span class="force-item__badge">Adaptabilité</span>
                 <h4>Adaptabilité</h4>
                 <p>Je m'adapte facilement au contexte : famille, amis, travail.</p>
               </article>
@@ -270,10 +272,10 @@
 
         <!-- DISC -->
         <div class="disc-grid">
-          <article class="card disc-card reveal">
-            <h3 class="card__title"><span class="card__icon" aria-hidden="true">▤</span> Ma façon de fonctionner — profil DISC</h3>
+          <article class="disc-card reveal">
+            <h3 class="entry-title"><span class="entry-icon" aria-hidden="true">▤</span> Ma façon de fonctionner — AT &amp; DISC</h3>
             <p class="disc-lead">
-              Mon profil dominant est <strong>Enfant soumis (34)</strong>, suivi de
+              En Analyse transactionnelle, mon état du moi dominant est <strong>Enfant soumis (34)</strong>, suivi de
               <strong>Parent nourricier (28)</strong> et <strong>Adulte (26)</strong>.
             </p>
             <p class="disc-note">
@@ -281,8 +283,7 @@
               car je déteste la désorganisation. Quand personne ne structure le travail, mon stress devient plus fort
               que ma peur de prendre un groupe en charge.
             </p>
-
-            <div class="disc-chart" id="discChart" role="img" aria-label="Graphique du profil DISC : Enfant soumis 34, Parent nourricier 28, Adulte 26, Parent normatif 20, Enfant rebelle 14, Enfant libre 12.">
+            <div class="disc-chart" id="discChart" role="img" aria-label="Graphique du profil en Analyse transactionnelle : Enfant soumis 34, Parent nourricier 28, Adulte 26, Parent normatif 20, Enfant rebelle 14, Enfant libre 12.">
               <div class="disc-row" data-value="34">
                 <span class="disc-row__label">Enfant soumis</span>
                 <div class="disc-row__track"><div class="disc-row__bar"><i>34</i></div></div>
@@ -309,10 +310,14 @@
               </div>
             </div>
             <p class="disc-scale"><span>0</span><span>10</span><span>20</span><span>30</span><span>40</span></p>
+            <p class="disc-lead disc-lead--disc">
+              Au test DISC, mon profil est <strong>stable et conforme</strong> : dimension <strong>Verte (Stabilité)</strong>
+              dominante, avec la dimension <strong>Bleue (Conformité)</strong>.
+            </p>
           </article>
 
-          <article class="card disc-context reveal">
-            <h3 class="card__title"><span class="card__icon" aria-hidden="true">↻</span> Selon le contexte</h3>
+          <article class="disc-context reveal" data-tabs>
+            <h3 class="entry-title"><span class="entry-icon" aria-hidden="true">↻</span> Selon le contexte</h3>
             <div class="tabs" role="tablist" aria-label="Comportement selon le contexte">
               <button type="button" class="tab is-active" role="tab" aria-selected="true" aria-controls="panel-famille" id="tab-famille" data-tab="famille">En famille</button>
               <button type="button" class="tab" role="tab" aria-selected="false" aria-controls="panel-amis" id="tab-amis" data-tab="amis" tabindex="-1">Entre amis</button>
@@ -346,21 +351,308 @@
         <div class="reveal">
           <h3 class="group-title group-title--center">Mes axes de développement</h3>
           <div class="axes-grid">
-            <article class="axis-card">
-              <span class="axis-card__lvl">Axe 01</span>
+            <article class="axis-item">
+              <span class="axis-item__lvl">Axe 01</span>
               <h4>Dire vrai plutôt qu'éviter le conflit</h4>
               <p>J'ai tendance à éviter les conflits au point de mentir impulsivement, ce qui en crée de plus gros plus tard. Je veux apprendre à exprimer un désaccord tôt, calmement et honnêtement.</p>
             </article>
-            <article class="axis-card">
-              <span class="axis-card__lvl">Axe 02</span>
+            <article class="axis-item">
+              <span class="axis-item__lvl">Axe 02</span>
               <h4>Décider sans attendre la validation</h4>
               <p>Je recherche constamment la reconnaissance d'une personne responsable, ce qui me fait douter de chacune de mes actions et me paralyse. Je veux apprendre à faire confiance à mes décisions.</p>
             </article>
-            <article class="axis-card">
-              <span class="axis-card__lvl">Axe 03</span>
+            <article class="axis-item">
+              <span class="axis-item__lvl">Axe 03</span>
               <h4>Être moi-même avec mes camarades</h4>
               <p>J'ai peur de la façon dont mes camarades me perçoivent, au point de jouer un personnage pour me cacher. Je veux oser agir et parler comme je suis vraiment.</p>
             </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= RÉFLEXION & COMMUNICATION ================= -->
+    <section class="section" id="communication">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="eyebrow"><span class="section__num">03</span> Mieux me comprendre</p>
+          <h2 class="section__title">Réflexion &amp; <span>communication</span></h2>
+          <p class="section__sub">L'essentiel de ce que les tests AT et DISC m'ont appris, et comment je communique quand ça coince. Choisis un chapitre.</p>
+        </header>
+
+        <div class="comm-tabs reveal" data-tabs>
+          <div class="comm-tablist" role="tablist" aria-label="Réflexion &amp; communication : quatre chapitres">
+            <button type="button" class="comm-tab is-active" role="tab" id="comm-tab-profil" aria-selected="true" aria-controls="comm-panel-profil" tabindex="0">
+              <span class="comm-tab__num" aria-hidden="true">I</span>
+              <span class="comm-tab__label">Profil <em>AT &amp; DISC</em></span>
+            </button>
+            <button type="button" class="comm-tab" role="tab" id="comm-tab-karpman" aria-selected="false" aria-controls="comm-panel-karpman" tabindex="-1">
+              <span class="comm-tab__num" aria-hidden="true">II</span>
+              <span class="comm-tab__label">Triangle de Karpman</span>
+            </button>
+            <button type="button" class="comm-tab" role="tab" id="comm-tab-osbd" aria-selected="false" aria-controls="comm-panel-osbd" tabindex="-1">
+              <span class="comm-tab__num" aria-hidden="true">III</span>
+              <span class="comm-tab__label">OSBD &amp; plan d'action</span>
+            </button>
+            <button type="button" class="comm-tab" role="tab" id="comm-tab-mail" aria-selected="false" aria-controls="comm-panel-mail" tabindex="-1">
+              <span class="comm-tab__num" aria-hidden="true">IV</span>
+              <span class="comm-tab__label">Mail <em>avant / après</em></span>
+            </button>
+          </div>
+
+          <div class="comm-panels">
+            <!-- I. Profil AT & DISC -->
+            <section class="comm-panel is-active" role="tabpanel" id="comm-panel-profil" aria-labelledby="comm-tab-profil" tabindex="0">
+              <h3 class="comm-panel__title">Profil <em>AT &amp; DISC</em></h3>
+              <p class="comm-panel__lead">
+                Deux tests, un même constat : je m'adapte, j'écoute et je cherche l'harmonie — parfois au prix de ma propre voix.
+              </p>
+
+              <div class="comm-cols">
+                <div class="comm-block">
+                  <h4 class="comm-sub">Analyse transactionnelle</h4>
+                  <p class="comm-lead">
+                    <strong>Enfant soumis (34)</strong> domine, devant <strong>Parent nourricier (28)</strong>,
+                    <strong>Adulte (26)</strong> et <strong>Parent normatif (26)</strong>. Enfant rebelle (14) et Enfant libre (12) sont bas.
+                  </p>
+                  <p>
+                    Je m'adapte, je respecte les consignes et je cherche l'harmonie. Mais j'attends d'une personne responsable que
+                    mes décisions soient validées : cela me fait douter et me paralyse parfois. Je garde aussi mes émotions et mes
+                    désaccords pour moi.
+                  </p>
+                </div>
+                <div class="comm-block">
+                  <h4 class="comm-sub">DISC</h4>
+                  <p class="comm-lead">
+                    Profil <strong>stable et conforme</strong> : dimension <strong>Verte (Stabilité)</strong> dominante,
+                    avec la dimension <strong>Bleue (Conformité)</strong>.
+                  </p>
+                  <div class="disc-badges" role="group" aria-label="Dimensions DISC">
+                    <span class="disc-badge disc-badge--green">Vert · Stabilité</span>
+                    <span class="disc-badge disc-badge--blue">Bleu · Conformité</span>
+                    <span class="disc-badge disc-badge--muted">Rouge · Dominance <em>peu présent</em></span>
+                    <span class="disc-badge disc-badge--muted">Jaune · Influence <em>peu présent</em></span>
+                  </div>
+                  <p>
+                    J'écoute avant de parler et j'aime les règles claires et le travail structuré. Les côtés Rouge (m'affirmer) et
+                    Jaune (m'exprimer spontanément) sont peu présents : c'est ce que je veux développer.
+                  </p>
+                </div>
+              </div>
+
+              <h4 class="comm-sub comm-sub--section">Mes forces et mes points de vigilance</h4>
+              <div class="comm-cols">
+                <div class="comm-block">
+                  <h5 class="comm-mini">Les trois forces que je reconnais</h5>
+                  <ul class="comm-list">
+                    <li><strong>Écoute et empathie.</strong> Je remarque l'ambiance et je laisse les gens s'exprimer ; mes camarades se confient facilement à moi.</li>
+                    <li><strong>Fiabilité et coopération.</strong> Je tiens mes engagements et respecte les consignes ; en groupe, on peut compter sur moi.</li>
+                    <li><strong>Adaptabilité et organisation.</strong> Je m'adapte au contexte et je prends les choses en main quand le groupe est désorganisé.</li>
+                  </ul>
+                </div>
+                <div class="comm-block">
+                  <h5 class="comm-mini">Ce qui peut me limiter</h5>
+                  <ul class="comm-list">
+                    <li><strong>La peur du conflit.</strong> Je dis oui, je me tais ou je mens impulsivement pour préserver la paix — et le conflit revient plus gros.</li>
+                    <li><strong>Le besoin de validation.</strong> Sans reconnaissance d'une personne responsable, je doute de mes actions et je me paralyse.</li>
+                    <li><strong>L'excès de conformité.</strong> Je m'adapte tellement aux autres que je joue parfois un personnage pour être accepté.</li>
+                    <li><strong>La surcharge du « sauveur ».</strong> Je porte plus que ma part, ce qui augmente mon stress.</li>
+                  </ul>
+                </div>
+              </div>
+              <p class="comm-note">
+                <strong>À retenir :</strong> mon sens des responsabilités est une force quand il structure le groupe, mais il m'épuise
+                quand je fais le travail des autres à leur place.
+              </p>
+
+              <h4 class="comm-sub comm-sub--section">Mon profil au quotidien</h4>
+              <div class="comm-cols">
+                <div class="comm-block">
+                  <h5 class="comm-mini">Mes forces en action</h5>
+                  <ul class="comm-list">
+                    <li><strong>Projet de dev2 à l'EPHEC :</strong> personne ne voulait être chef d'équipe ; j'ai pris en charge le développement et la coordination, et j'ai appris à organiser le travail et à communiquer mes difficultés à temps.</li>
+                    <li><strong>Donjons &amp; Dragons :</strong> j'écoute les idées des autres, je m'adapte aux imprévus et je gère des ressources limitées.</li>
+                    <li><strong>Tour de la Belgique :</strong> j'ai organisé les paiements et une partie des voyages, et j'ai pris mes responsabilités quand le groupe avait besoin d'un cadre.</li>
+                  </ul>
+                </div>
+                <div class="comm-block">
+                  <h5 class="comm-mini">Dans les relations avec les autres</h5>
+                  <ul class="comm-list">
+                    <li><strong>Je parle peu et j'évite de contredire.</strong> Face à quelqu'un de très direct (Rouge/Jaune), je me referme d'abord : je dois oser poser des questions et donner mon avis.</li>
+                    <li><strong>En travail de groupe,</strong> je suis le membre fiable qui structure en silence — mais si personne ne cadre, mon stress monte et je deviens chef d'équipe malgré moi.</li>
+                  </ul>
+                </div>
+              </div>
+            </section>
+
+            <!-- II. Triangle de Karpman -->
+            <section class="comm-panel" role="tabpanel" id="comm-panel-karpman" aria-labelledby="comm-tab-karpman" tabindex="0" hidden>
+              <h3 class="comm-panel__title">Triangle de Karpman</h3>
+              <p class="comm-panel__lead">
+                Mon réflexe : le Sauveur. Quand je m'épuise à porter le groupe, il bascule en Victime — et sous le stress,
+                je peux glisser vers Persécuteur.
+              </p>
+
+              <ul class="karpman-roles" aria-label="Les trois rôles du triangle de Karpman">
+                <li class="role-pill role-pill--active">
+                  <span class="role-pill__name">Sauveur</span>
+                  <span class="role-pill__desc">Mon rôle spontané : je prends en charge, j'aide, j'évite le conflit.</span>
+                </li>
+                <li class="role-pill role-pill--slide">
+                  <span class="role-pill__name">Victime</span>
+                  <span class="role-pill__desc">Quand je suis débordé ou peu reconnu : je me sens seul, obligé, impuissant.</span>
+                </li>
+                <li class="role-pill">
+                  <span class="role-pill__name">Persécuteur</span>
+                  <span class="role-pill__desc">Quand mon stress déborde : je deviens directif, j'impose ou je m'énerve.</span>
+                </li>
+              </ul>
+              <p class="comm-note">
+                <strong>À noter :</strong> je ne suis pas Persécuteur spontané : j'y glisse quand mon stress dépasse ma capacité
+                à dire les choses calmement.
+              </p>
+
+              <div class="comm-cols comm-cols--spaced">
+                <div class="comm-block">
+                  <h4 class="comm-sub">Mon rôle spontané : Sauveur… qui bascule en Victime</h4>
+                  <p>
+                    Je prends souvent les choses en main pour que le groupe avance, et j'évite les tensions. Mais je me demande
+                    ensuite si on me trouve légitime, et je me sens seul à tout porter.
+                  </p>
+                  <p>
+                    <strong>Exemples :</strong> chef d'équipe du projet de dev2 par obligation, puis doute ; prise de contrôle du tour
+                    de la Belgique pour faire baisser mon stress.
+                  </p>
+                </div>
+                <div class="comm-block">
+                  <h4 class="comm-sub">Face à un désaccord : éviter, puis porter seul</h4>
+                  <p>
+                    D'abord j'évite : je me tais, je dis que ça va, ou je mens impulsivement pour ne pas créer de conflit.
+                    La frustration s'accumule, puis je me retire en <strong>Victime</strong> (« personne ne m'écoute ») ou je deviens
+                    <strong>Persécuteur</strong> malgré moi (j'impose, je m'énerve, je fais à la place de l'autre).
+                  </p>
+                  <p>
+                    <strong>Exemple :</strong> un coéquipier ne fait pas sa part → je la refais en ruminant, et ma colère sort plus tard.
+                  </p>
+                </div>
+              </div>
+            </section>
+
+            <!-- III. OSBD & plan d'action -->
+            <section class="comm-panel" role="tabpanel" id="comm-panel-osbd" aria-labelledby="comm-tab-osbd" tabindex="0" hidden>
+              <h3 class="comm-panel__title">OSBD &amp; plan d'action</h3>
+              <p class="comm-panel__lead">
+                Quatre étapes pour dire les choses sans attaquer ni porter seul : Observation, Sentiment, Besoin, Demande.
+              </p>
+
+              <div class="osbd-steps">
+                <div class="osbd-step">
+                  <span class="osbd-step__letter" aria-hidden="true">O</span>
+                  <h4>Observation</h4>
+                  <p>Rester sur les faits ; quand je stresse, je généralise vite (« tu ne fais jamais rien »).</p>
+                </div>
+                <div class="osbd-step osbd-step--hard">
+                  <span class="osbd-step__tag">Le plus difficile</span>
+                  <span class="osbd-step__letter" aria-hidden="true">S</span>
+                  <h4>Sentiment</h4>
+                  <p>Nommer ce que je ressens : je dis « ça va » ou je rationalise, par peur de paraître faible ou d'être jugé.</p>
+                </div>
+                <div class="osbd-step">
+                  <span class="osbd-step__letter" aria-hidden="true">B</span>
+                  <h4>Besoin</h4>
+                  <p>Dire ce dont j'ai besoin (repères clairs, aide) sans craindre de paraître exigeant.</p>
+                </div>
+                <div class="osbd-step osbd-step--hard">
+                  <span class="osbd-step__tag">Le plus difficile</span>
+                  <span class="osbd-step__letter" aria-hidden="true">D</span>
+                  <h4>Demande</h4>
+                  <p>Formuler une demande claire et négociable : peur du « non » et du conflit, alors je préfère faire moi-même.</p>
+                </div>
+              </div>
+
+              <div class="comm-practice">
+                <h4 class="comm-sub">Ce que ça aurait donné (tour de la Belgique)</h4>
+                <p>
+                  « Quand le planning n'était pas fixé la veille (O), je me suis senti stressé et perdu (S), parce que j'ai besoin
+                  de repères clairs (B). Est-ce que tu peux t'occuper des réservations avant vendredi, ou on les fait ensemble ce soir ? (D) »
+                </p>
+              </div>
+
+              <h4 class="comm-sub comm-sub--section">Ce que je veux améliorer, concrètement</h4>
+              <p class="comm-para">
+                Je veux surtout <strong>oser dire mes désaccords tôt et calmement</strong>, et exprimer mes émotions et mes demandes
+                au lieu d'éviter ou de porter seul.
+              </p>
+              <ol class="action-list">
+                <li><strong>Pause + OSBD :</strong> quand quelque chose m'agace, je respire, j'écris le fait, mon ressenti, mon besoin et ma demande, puis je parle avec « je ».</li>
+                <li><strong>Sortir du triangle :</strong> avant d'aider, je me demande « est-ce que je veux aider ou est-ce que je me sacrifie ? » et je demande un point d'étape au lieu de faire à la place de l'autre.</li>
+                <li><strong>Cadrer dès le début :</strong> proposer une répartition des rôles et des échéances dès la première réunion, et dire mon désaccord tout de suite.</li>
+              </ol>
+              <p class="comm-note">
+                Côté DISC, je m'entraîne aussi à prendre la parole spontanément (Jaune) et à assumer mes positions sans attendre
+                la validation d'une personne responsable (Rouge).
+              </p>
+            </section>
+
+            <!-- IV. Mail avant / après -->
+            <section class="comm-panel" role="tabpanel" id="comm-panel-mail" aria-labelledby="comm-tab-mail" tabindex="0" hidden>
+              <h3 class="comm-panel__title">Mail <em>avant / après</em></h3>
+              <p class="comm-panel__lead">
+                Un mail que j'ai écrit pour l'exercice OSBD — et la même réponse réécrite selon les règles du mail
+                professionnel : objet clair, formule d'appel, structure OSBD, politesse et signature.
+              </p>
+
+              <!-- ⚠ À PERSONNALISER : remplace [Nom du responsable] et, si besoin, [jour] par les vrais noms / dates. -->
+              <div class="mail-pair">
+                <div class="mail-col mail-col--before">
+                  <span class="mail-tag">Avant · le mail envoyé</span>
+                  <dl class="mail-meta">
+                    <div><dt>À</dt><dd>Mon responsable</dd></div>
+                    <div><dt>Objet</dt><dd class="mail-meta__none">(aucun objet)</dd></div>
+                  </dl>
+                  <p class="mail-text">Bonsoir, malheureusement il n'est pas possible pour moi de faire des heure supplémentaire car j'ai déja des obligations pour ce soir.</p>
+                </div>
+                <div class="mail-col mail-col--after">
+                  <span class="mail-tag mail-tag--after">Après · le mail réécrit</span>
+                  <dl class="mail-meta">
+                    <div><dt>À</dt><dd>[Nom du responsable]</dd></div>
+                    <div><dt>Objet</dt><dd>Disponibilité pour les heures supplémentaires de vendredi</dd></div>
+                  </dl>
+                  <p class="mail-text">Bonjour [Nom du responsable],</p>
+                  <p class="mail-text">Je vous remercie de m'avoir sollicité pour effectuer des heures supplémentaires ce vendredi. Je ne suis malheureusement pas disponible pour les effectuer.</p>
+                  <p class="mail-text">Ce vendredi, j'ai prévu de longue date une sortie entre amis pour ce week-end, que j'organise et que je ne peux pas annuler. Je suis ennuyé de ne pas pouvoir répondre favorablement à votre demande, car j'aime m'investir dans l'équipe et je ne voudrais pas vous laisser dans l'embarras.</p>
+                  <p class="mail-text">J'ai besoin de respecter cet engagement et de préserver mon équilibre, tout en restant fiable et disponible pour le travail. Serait-il possible de décaler ces heures supplémentaires à un autre jour de la semaine prochaine, ou de les répartir sur plusieurs jours ? Je peux aussi arriver plus tôt [jour] ou rattraper ces heures sur un créneau avant vendredi soir.</p>
+                  <p class="mail-text">Pourriez-vous me dire ce qui vous arrange le mieux ? Je vous remercie de votre compréhension et reste disponible pour en discuter si besoin.</p>
+                  <p class="mail-text">Cordialement,<br>Baptiste Grolaux</p>
+                </div>
+              </div>
+
+              <h4 class="comm-sub comm-sub--section">Ce que la réécriture change</h4>
+              <ul class="mail-keys">
+                <li>
+                  <span class="mail-key">O · Observation</span>
+                  <p>« Vous m'avez demandé des heures supplémentaires ce vendredi ; j'ai prévu de longue date une sortie entre amis pour ce week-end. » Des faits précis, sans jugement.</p>
+                </li>
+                <li>
+                  <span class="mail-key">S · Sentiment</span>
+                  <p>« Je suis ennuyé de ne pas pouvoir répondre favorablement. » Le ressenti est nommé avec « je », au lieu du vague « malheureusement ».</p>
+                </li>
+                <li>
+                  <span class="mail-key">B · Besoin</span>
+                  <p>« J'ai besoin de respecter cet engagement et de préserver mon équilibre. » Ce qui compte pour moi est dit clairement, sans me justifier.</p>
+                </li>
+                <li>
+                  <span class="mail-key">D · Demande</span>
+                  <p>« Serait-il possible de décaler ces heures à un autre jour… ? » Une demande précise et négociable, avec des alternatives — pas un simple refus.</p>
+                </li>
+              </ul>
+              <p class="comm-note">
+                <strong>Ce que j'ai appris :</strong> dire non poliment, ce n'est pas refuser la personne. Un objet clair, un
+                « je », les faits, mon besoin et une proposition alternative transforment un refus sec en message professionnel.
+                L'original n'avait ni objet, ni nom, ni politesse, ni signature — et deux fautes (« des heure supplémentaire », « déja »).
+              </p>
+            </section>
+
           </div>
         </div>
       </div>
@@ -370,7 +662,7 @@
     <section class="section" id="experiences">
       <div class="container">
         <header class="section__head reveal">
-          <p class="eyebrow"><span class="section__num">03</span> Ce que je peux prouver</p>
+          <p class="eyebrow"><span class="section__num">04</span> Ce que je peux prouver</p>
           <h2 class="section__title">Expériences &amp; <span>compétences</span></h2>
           <p class="section__sub">Une expérience, ce qu'elle m'a appris, ce qu'elle dit de moi — et la compétence que j'y associe.</p>
         </header>
@@ -467,7 +759,7 @@
   <footer class="site-footer">
     <div class="container site-footer__inner">
       <div>
-        <p class="brand__name brand__name--footer">Baptiste<span>.</span>Grolaux</p>
+        <p class="brand__name brand__name--footer">Baptiste<span> </span>Grolaux</p>
         <p class="site-footer__sub">ePortfolio — Technologie de l'informatique · EPHEC</p>
       </div>
       <p class="site-footer__made">Écrit à la plume avec HTML, CSS &amp; JavaScript <span aria-hidden="true">·</span> <a href="#accueil">Retour en haut ↑</a></p>

@@ -194,35 +194,38 @@
     });
   }
 
-  /* ---------- Onglets « Selon le contexte » ---------- */
-  const tabs = $$(".tab");
-  const panels = $$(".tab-panel");
-  function activateTab(tab) {
-    tabs.forEach((t) => {
-      const selected = t === tab;
-      t.classList.toggle("is-active", selected);
-      t.setAttribute("aria-selected", String(selected));
-      t.tabIndex = selected ? 0 : -1;
-    });
-    panels.forEach((panel) => {
-      const match = panel.id === "panel-" + tab.dataset.tab;
-      panel.classList.toggle("is-active", match);
-      panel.hidden = !match;
-    });
-  }
-  tabs.forEach((tab, idx) => {
-    tab.addEventListener("click", () => activateTab(tab));
-    tab.addEventListener("keydown", (e) => {
-      let next = null;
-      if (e.key === "ArrowRight") next = tabs[(idx + 1) % tabs.length];
-      if (e.key === "ArrowLeft") next = tabs[(idx - 1 + tabs.length) % tabs.length];
-      if (e.key === "Home") next = tabs[0];
-      if (e.key === "End") next = tabs[tabs.length - 1];
-      if (next) {
-        e.preventDefault();
-        activateTab(next);
-        next.focus();
-      }
+  /* ---------- Onglets accessibles (plusieurs groupes par page) ---------- */
+  $$("[data-tabs]").forEach((group) => {
+    const tabs = $$("[role='tab']", group);
+    const panels = $$("[role='tabpanel']", group);
+    if (!tabs.length || !panels.length) return;
+    function activateTab(tab, focus) {
+      tabs.forEach((t) => {
+        const selected = t === tab;
+        t.classList.toggle("is-active", selected);
+        t.setAttribute("aria-selected", String(selected));
+        t.tabIndex = selected ? 0 : -1;
+      });
+      panels.forEach((panel) => {
+        const match = panel.id === tab.getAttribute("aria-controls");
+        panel.classList.toggle("is-active", match);
+        panel.hidden = !match;
+      });
+      if (focus) tab.focus();
+    }
+    tabs.forEach((tab, idx) => {
+      tab.addEventListener("click", () => activateTab(tab, false));
+      tab.addEventListener("keydown", (e) => {
+        let next = null;
+        if (e.key === "ArrowRight" || e.key === "ArrowDown") next = tabs[(idx + 1) % tabs.length];
+        if (e.key === "ArrowLeft" || e.key === "ArrowUp") next = tabs[(idx - 1 + tabs.length) % tabs.length];
+        if (e.key === "Home") next = tabs[0];
+        if (e.key === "End") next = tabs[tabs.length - 1];
+        if (next) {
+          e.preventDefault();
+          activateTab(next, true);
+        }
+      });
     });
   });
 
